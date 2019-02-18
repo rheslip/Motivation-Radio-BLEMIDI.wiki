@@ -11,14 +11,23 @@ The default Motivation Radio BTLE device name is "MRAD1" but you can easily chan
 Great iOS Apps for Eurorack (IMO):
 
 Adafruit's Bluefruit - mentioned above, very handy for finding and getting BTLE info from devices - Free
+
 MIDI Wrench - great for seeing what MIDI messages are being sent/received - Free
+
 Midimittr - mentioned above. Handy for connecting/disconnecting MIDI devices
+
 Ribn - really great 8 channel ribbon controller app with automation. BLEMIDI works very well as a CC controller with this app. $2.99
+
 AUXY - great little piano roll sequencer/drum machine/song composer. the older free version supports MIDI out. Connect to Motivation Radio with another app first and it will show up in the MIDI output device list
+
 TouchOSC - Create a custom UI with sliders, switches, pots, X/Y pads etc and send those controls to your rack wirelessly via Motivation Radio. Supports MIDI and/or OSC messages. Really awesome! Approx $5.
+
 Refraktions - touch controller with automation and AI. Designed specifically for controlling live synth performances. Approx $5.
+
 Xequence - great multi track MIDI recorder and sequencer. Approx $10.
+
 Quantum - great 960 style MIDI sequencer - super flexible. Approx $10
+
 Different Drummer - Generative music app. Takes a while to learn. Much more than a drum machine, it can create very interesting music based on cyclic waves. I love it! Approx $5.
 
 
