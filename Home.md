@@ -14,9 +14,11 @@ The default Motivation Radio BTLE device name is "MRAD1" but you can easily chan
 
 Compiling the Code
 
-I use Arduino 1.85. You must install the [ESP32 Arduino](https://github.com/espressif/arduino-esp32) add on. You may have to install a CP2102 USB to serial driver depending on which OS you are using. Load the source files and from the boards menu select "ESP32 Dev Module" and select the correct serial port. The only other setting you may have to change is the partition scheme which affects how much flash is available for the code. The ESP32 libraries are huge and you will probably run out of flash space with the default partition scheme which provides 1 MB of flash for code. If you select "NO OTA" or "LARGE APP" you can have up to 2 MB of code. I'm sure its possible to use the entire 4 MB of flash for code but you will have to create a custom partition scheme which is beyond the scope of this document.
+I use Arduino 1.85. You must install the [ESP32 Arduino](https://github.com/espressif/arduino-esp32) add on. You may have to install a CP2102 USB to serial driver depending on which OS you are using. Load the source files and from the boards menu select "ESP32 Dev Module" and select the correct serial port. The only other setting you may have to change is the partition scheme which affects how much flash is available for the code. The ESP32 libraries are huge and you will probably run out of flash space with the default partition scheme which provides 1 MB of flash for code. If you select "No OTA" or "Minimal" you can have up to 2 MB of code. I'm sure its possible to use the entire 4 MB of flash for code but you will have to create a custom partition scheme which is beyond the scope of this document.
 
 ![](https://github.com/rheslip/Motivation-Radio-BLEMIDI/blob/master/images/screenshot-1.jpg)
+
+
 
 
 Great iOS Apps for Eurorack (IMO):
